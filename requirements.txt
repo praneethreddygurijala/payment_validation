@@ -1,0 +1,11 @@
+# Core dependencies for UPI Payment Screenshot Extractor
+paddlepaddle-gpu                # GPU-accelerated PaddlePaddle (Linux/CUDA)
+paddleocr>=2.8.0                # PaddleOCR text extraction
+Pillow>=10.0.0                  # Image loading utilities
+
+# Server dependencies
+fastapi>=0.111.0
+uvicorn>=0.30.0
+python-multipart>=0.0.9
+requests>=2.31.0
+opencv-python-headless>=4.8.0.0

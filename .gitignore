@@ -1,0 +1,29 @@
+# Python stuff
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# OCR/Model Caches
+.paddleocr/
+.cache/
+
+# Project Specific
+*.pem
+*.key
+nohup.out
+server.log
+deploy.sh
+
+# IDE/Junk
+.DS_Store
+.pytest_cache/
+.vscode/
+.idea/
+
+# Testing artifacts
+*.png
+*.jpg
+*.jpeg
+!tests/*.png # Keep test samples if any
